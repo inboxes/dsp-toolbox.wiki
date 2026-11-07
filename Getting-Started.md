@@ -8,7 +8,7 @@
 
 You need Windows 10 22H2 or 11 (64-bit). If SmartScreen says "Windows protected your PC", the app is unsigned rather than known to be unsafe. Choose **More info**, then **Run anyway**. To check your download first, compare it with the release's `SHA256SUMS-<version>.txt`.
 
-To remove the app, delete its folder. Your settings, sessions, logs and user modules are in `%LOCALAPPDATA%\DSPToolbox`, so delete that folder as well if you don't want to keep them.
+Keep the app in a folder you can write to, such as one in your user folder, because modules you install go in its `modules` folder. To remove the app and its modules, delete its folder. Your settings, sessions and logs are in `%LOCALAPPDATA%\DSPToolbox`, so delete that folder as well if you don't want to keep them.
 
 ## The window
 

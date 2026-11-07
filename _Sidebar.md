@@ -10,6 +10,7 @@
 - [Spectrogram and Level Meter](Spectrogram-and-Level-Meter)
 - [3D Spatializer](3D-Spatializer)
 - [HRTF Sets](HRTF-Sets)
+- [Audio Analysis](Audio-Analysis)
 
 **More**
 - [Sessions, Export and Recording](Sessions-Export-Recording)

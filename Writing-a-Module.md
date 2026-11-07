@@ -23,7 +23,7 @@ ctest --test-dir build --output-on-failure
 
 ## Try it
 
-Copy `build/bin/modules/me.myfilter` to `%LOCALAPPDATA%\DSPToolbox\modules`, then press **Rescan** in the app's Module Browser.
+Copy `build/bin/modules/me.myfilter` to the `modules` folder next to the app, then press **Rescan** in the app's Module Browser.
 
 ## Share it
 
